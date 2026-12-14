@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.git/
+reports/
+notebooks/
+.dockerignore
+docker-compose.yml

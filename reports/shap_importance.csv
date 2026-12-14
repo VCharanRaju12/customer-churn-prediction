@@ -1,0 +1,20 @@
+,mean_abs_shap,direction
+tenure,1.0168414719035694,decreases churn risk
+MonthlyCharges,0.5928657603646288,increases churn risk
+InternetService,0.5810501183239045,decreases churn risk
+Contract,0.5444467539001896,increases churn risk
+TotalCharges,0.3975628994589342,increases churn risk
+StreamingMovies,0.24406678190757208,increases churn risk
+StreamingTV,0.22999678845502394,decreases churn risk
+OnlineSecurity,0.19445313594533611,decreases churn risk
+PaymentMethod,0.18227585659456405,increases churn risk
+TechSupport,0.16823749092188306,decreases churn risk
+PaperlessBilling,0.1640115289455122,decreases churn risk
+MultipleLines,0.16028324839941427,decreases churn risk
+OnlineBackup,0.10887768024040825,increases churn risk
+Dependents,0.10643597459646018,decreases churn risk
+DeviceProtection,0.10610502296845668,decreases churn risk
+SeniorCitizen,0.0368020001734986,decreases churn risk
+gender,0.015613736904908795,decreases churn risk
+Partner,0.008787914481285042,decreases churn risk
+PhoneService,0.0039146566259910046,decreases churn risk

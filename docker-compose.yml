@@ -1,0 +1,18 @@
+services:
+  api:
+    build: .
+    image: churn-api:latest
+    command: uvicorn app.api:app --host 0.0.0.0 --port 8000
+    ports:
+      - "8000:8000"
+
+  frontend:
+    build: .
+    image: churn-api:latest
+    command: streamlit run app/streamlit_app.py --server.headless true --server.address 0.0.0.0
+    environment:
+      - API_URL=http://api:8000
+    ports:
+      - "8501:8501"
+    depends_on:
+      - api
